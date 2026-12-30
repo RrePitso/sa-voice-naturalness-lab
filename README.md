@@ -67,4 +67,4 @@ Matching a number, such as speaking rate, did not make the voice sound noticeabl
 
 ## Running it
 
-Open `sa_voice_lab_01_analysis.ipynb` in Colab, set **Runtime version** to 2026.07, supply your own `flat.aac` and `advert.aac` in Google Drive, update the folder path, and run the cells. My recordings are not included in the repository files.
+Open `sa_voice_lab_01_analysis.ipynb` in Colab, set the **runtime version** to 2026.07 and run all. My recordings download automatically
